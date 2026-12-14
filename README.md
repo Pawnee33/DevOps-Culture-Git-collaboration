@@ -5,5 +5,5 @@ Sandbox repo to practice the Pull Request workflow.
 
 ## About
 
-## Team
-Salut la team !
+## Authors
+- **DaRKkem** - [GitHub](https://github.com/DaRKkem)
